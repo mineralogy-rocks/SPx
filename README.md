@@ -6,7 +6,7 @@
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" /></a>
 </p>
 
-**SPx** (short for SPectral unmiXing) is a tool designed to process spectral data (including, but not limited to, Near-Infrared (NIR) data). This tool facilitates extracting features, generating visualizations and statistics, and applying linear spectral unmixing (LSUMx) to retrieve phase content from measured spectra. A full description of the tool, its installation, architecture and implementation, and demonstrations of case studies can be found in this paper (Gread et al., 2026), which uses NIR data from bentonite–smectite as an example.
+**SPx** (short for SPectral unmiXing) is a tool designed to process spectral data (including, but not limited to, Near-Infrared (NIR) data). This tool facilitates extracting features, generating visualizations and statistics, and applying linear spectral unmixing (LSUMx) to retrieve phase content from measured spectra. A full description of the tool, its installation, architecture and implementation, and demonstrations of case studies can be found in this paper ([Gread et al., 2026](https://doi.org/10.1007/s12145-026-02311-7)), which uses NIR data from bentonite–smectite as an example.
 
 The spectrum processing code (main) was adapted from [Cardoso-Fernandes et al. (2021)](http://doi.org/10.5281/zenodo.4575375), and the prediction and unmixing code was created based on this study [Gread et al. (2025)](https://doi.org/10.1016/j.clay.2025.107748).
 
